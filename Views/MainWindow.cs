@@ -165,6 +165,10 @@ public sealed class MainWindow : Window
             foot.Children.Add(admin);
         }
 
+        var feedback = new Button { Content = "Send feedback", Classes = { "ghost" }, HorizontalAlignment = HorizontalAlignment.Stretch };
+        ToolTip.SetTip(feedback, "Report a problem, ask a question or suggest an idea. You get a ticket to follow.");
+        feedback.Click += (_, _) => Feedback.Show(this);
+        foot.Children.Add(feedback);
         DockPanel.SetDock(foot, Dock.Bottom);
         dock.Children.Add(foot);
 
