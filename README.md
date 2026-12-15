@@ -17,6 +17,7 @@ Every drive in your PC with a clear verdict: **Good**, **Caution** or **Bad**, t
 - **Works without administrator rights** and says exactly what it couldn't read; **Restart as administrator** reads the rest (error counters, SATA SMART attributes and thresholds).
 - **Copy report / Save report:** every drive as plain text, for a ticket or a forum post.
 - **Read only:** it never writes to a drive or changes a setting.
+- **Send feedback** from the sidebar: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **pxd standard:** dark pxd title bar, remembers its window, one copy at a time, installed and kept up to date by **[pxd Toolkit](https://github.com/pxdtek/pxdToolkit)**.
 
 | Caution: a worn NVMe drive | Bad: a failing hard drive |
